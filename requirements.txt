@@ -1,3 +1,5 @@
 streamlit
 pandas
-mysql-connector-pythonnumpy
+mysql-connector-python
+numpy
+matlpotlib
